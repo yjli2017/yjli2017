@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 76" width="1000" height="76" role="img" aria-label="Toolkit. The tools behind the work.">
-<title>Toolkit. The tools behind the work.</title>
-<text x="0" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#F5F5F7">Toolkit. <tspan fill="#86868B">The tools behind the work.</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 62" width="1000" height="62" role="img" aria-label="03 Toolkit">
+<title>03 Toolkit</title>
+<text x="0" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#F87171" letter-spacing="1.2">03</text>
+<text x="34" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#F1F5F9" letter-spacing="-0.6">Toolkit</text>
+<line x1="169" y1="35" x2="1000" y2="35" stroke="#243040" stroke-width="1.2"/>
 </svg>

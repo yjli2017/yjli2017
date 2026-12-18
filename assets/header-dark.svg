@@ -1,17 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 448" width="1000" height="448" role="img" aria-label="Yongjun Li — Bioinformatics Scientist. Decoding full-length transcriptomes to illuminate rare genetic disease.">
-<title>Yongjun Li — Bioinformatics Scientist. Decoding full-length transcriptomes to illuminate rare genetic disease.</title>
-<style>.breathe,.inc{animation:br 5s ease-in-out infinite}@keyframes br{0%,100%{opacity:1}50%{opacity:.55}}.skip{animation:sk 5s ease-in-out infinite}@keyframes sk{0%,100%{opacity:.45}50%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
-<defs><linearGradient id="eb" x1="0" x2="1"><stop offset="0" stop-color="#2997FF"/><stop offset="0.5" stop-color="#BF5AF2"/><stop offset="1" stop-color="#FF6482"/></linearGradient><linearGradient id="arc" gradientUnits="userSpaceOnUse" x1="250" x2="750"><stop offset="0" stop-color="#2997FF"/><stop offset="1" stop-color="#BF5AF2"/></linearGradient><linearGradient id="cas" x1="0" x2="1"><stop offset="0" stop-color="#2997FF"/><stop offset="1" stop-color="#BF5AF2"/></linearGradient></defs>
-<text x="500" y="62" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="url(#eb)" text-anchor="middle" letter-spacing="-0.2">Bioinformatics Scientist</text>
-<text x="500" y="150" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="88" font-weight="700" fill="#F5F5F7" text-anchor="middle" letter-spacing="-2.6">Yongjun Li</text>
-<text x="500" y="204" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#A1A1A6" text-anchor="middle" letter-spacing="-0.4">Decoding full-length transcriptomes</text>
-<text x="500" y="238" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#A1A1A6" text-anchor="middle" letter-spacing="-0.4">to illuminate rare genetic disease.</text>
-<line x1="232" y1="348" x2="768" y2="348" stroke="#30363D" stroke-width="2" stroke-linecap="round"/>
-<path class="inc" d="M360,335 C360,274 450,274 450,335" fill="none" stroke="url(#arc)" stroke-width="2.5" stroke-linecap="round"/>
-<path class="inc" d="M550,335 C550,274 640,274 640,335" fill="none" stroke="url(#arc)" stroke-width="2.5" stroke-linecap="round"/>
-<path class="skip" d="M360,361 C360,426 640,426 640,361" fill="none" stroke="#86868B" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 6"/>
-<rect x="250" y="336" width="110" height="24" rx="12" fill="#F5F5F7"/>
-<rect class="breathe" x="450" y="336" width="100" height="24" rx="12" fill="url(#cas)"/>
-<rect x="640" y="336" width="110" height="24" rx="12" fill="#F5F5F7"/>
-<text x="500" y="432" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#86868B" text-anchor="middle">exon skipping</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="1000" height="480" role="img" aria-label="Yongjun Li — Bioinformatics Scientist. Long-read transcriptomics, RNA splicing and rare disease genomics.">
+<title>Yongjun Li — Bioinformatics Scientist. Long-read transcriptomics, RNA splicing and rare disease genomics.</title>
+<style>.cas,.inc{animation:br 5.5s ease-in-out infinite}@keyframes br{0%,100%{opacity:1}50%{opacity:.58}}.skip{animation:sk 5.5s ease-in-out infinite}@keyframes sk{0%,100%{opacity:.52}50%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<text x="500" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" fill="#2DD4BF" text-anchor="middle" letter-spacing="2.4">BIOINFORMATICS SCIENTIST</text>
+<text x="500" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="80" font-weight="700" fill="#F1F5F9" text-anchor="middle" letter-spacing="-2.2">Yongjun Li</text>
+<text x="500" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21.5" font-weight="400" fill="#94A3B8" text-anchor="middle" letter-spacing="-0.2">Long-read transcriptomics, RNA splicing &amp; rare disease genomics.</text>
+<rect x="110.5" y="224.5" width="779" height="243" rx="16" fill="#131922" stroke="#243040" stroke-width="1"/>
+<text x="138" y="260" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#64748B">5′</text>
+<text x="862" y="260" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#64748B" text-anchor="end">3′</text>
+<line x1="164" y1="256" x2="836" y2="256" stroke="#243040" stroke-width="1"/>
+<line x1="200" y1="252.5" x2="200" y2="259.5" stroke="#334155" stroke-width="1"/>
+<line x1="288" y1="252.5" x2="288" y2="259.5" stroke="#334155" stroke-width="1"/>
+<line x1="376" y1="252.5" x2="376" y2="259.5" stroke="#334155" stroke-width="1"/>
+<line x1="464" y1="252.5" x2="464" y2="259.5" stroke="#334155" stroke-width="1"/>
+<line x1="552" y1="252.5" x2="552" y2="259.5" stroke="#334155" stroke-width="1"/>
+<line x1="640" y1="252.5" x2="640" y2="259.5" stroke="#334155" stroke-width="1"/>
+<line x1="728" y1="252.5" x2="728" y2="259.5" stroke="#334155" stroke-width="1"/>
+<line x1="816" y1="252.5" x2="816" y2="259.5" stroke="#334155" stroke-width="1"/>
+<text x="500" y="246" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#64748B" text-anchor="middle" letter-spacing="1.4">ALTERNATIVE SPLICING · LONG-READ ISOFORMS</text>
+<line x1="192" y1="338" x2="808" y2="338" stroke="#334155" stroke-width="1.6"/>
+<path d="M375,334.5 L379.5,338 L375,341.5" fill="none" stroke="#334155" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M393,334.5 L397.5,338 L393,341.5" fill="none" stroke="#334155" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M411,334.5 L415.5,338 L411,341.5" fill="none" stroke="#334155" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M583,334.5 L587.5,338 L583,341.5" fill="none" stroke="#334155" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M601,334.5 L605.5,338 L601,341.5" fill="none" stroke="#334155" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M619,334.5 L623.5,338 L619,341.5" fill="none" stroke="#334155" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="inc" d="M344,328 C344,280 446,280 446,328" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round"/>
+<path class="inc" d="M554,328 C554,280 656,280 656,328" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round"/>
+<path class="skip" d="M344,348 C344,396 656,396 656,348" fill="none" stroke="#F87171" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="5 5"/>
+<rect x="220" y="329" width="124" height="18" rx="3" fill="#7CB2FF"/>
+<rect class="cas" x="446" y="329" width="108" height="18" rx="3" fill="#F87171"/>
+<rect x="656" y="329" width="124" height="18" rx="3" fill="#7CB2FF"/>
+<text x="395" y="284" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" fill="#2DD4BF" text-anchor="middle">inclusion</text>
+<text x="605" y="284" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" fill="#2DD4BF" text-anchor="middle">inclusion</text>
+<text x="500" y="399" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" fill="#F87171" text-anchor="middle">exon skipping (Δ exon 2)</text>
+<text x="138" y="426" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#2DD4BF" letter-spacing="0.8">ISOFORM A</text>
+<line x1="220" y1="422" x2="780" y2="422" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1.4"/>
+<rect x="220" y="418.5" width="124" height="7" rx="2" fill="#2DD4BF"/>
+<rect x="446" y="418.5" width="108" height="7" rx="2" fill="#2DD4BF"/>
+<rect x="656" y="418.5" width="124" height="7" rx="2" fill="#2DD4BF"/>
+<text x="138" y="448" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#F87171" letter-spacing="0.8">ISOFORM B</text>
+<line x1="220" y1="444" x2="780" y2="444" stroke="#F87171" stroke-opacity="0.45" stroke-width="1.4"/>
+<rect x="220" y="440.5" width="124" height="7" rx="2" fill="#F87171"/>
+<rect x="656" y="440.5" width="124" height="7" rx="2" fill="#F87171"/>
 </svg>

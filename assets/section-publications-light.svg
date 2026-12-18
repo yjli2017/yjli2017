@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 76" width="1000" height="76" role="img" aria-label="Publications. Selected work.">
-<title>Publications. Selected work.</title>
-<text x="0" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.2" fill="#1D1D1F">Publications. <tspan fill="#86868B">Selected work.</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 62" width="1000" height="62" role="img" aria-label="04 Selected Publications">
+<title>04 Selected Publications</title>
+<text x="0" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="700" fill="#0F766E" letter-spacing="1.2">04</text>
+<text x="34" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#0F172A" letter-spacing="-0.6">Selected Publications</text>
+<line x1="396" y1="35" x2="1000" y2="35" stroke="#E2E8F0" stroke-width="1.2"/>
 </svg>

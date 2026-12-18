@@ -1,45 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 424" width="1000" height="424" role="img" aria-label="Research: RNA splicing, long-read sequencing, rare disease genomics, multi-omic integration, machine learning, sleep and circadian biology.">
-<title>Research: RNA splicing, long-read sequencing, rare disease genomics, multi-omic integration, machine learning, sleep and circadian biology.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 408" width="1000" height="408" role="img" aria-label="Research focus: RNA splicing, long-read sequencing, rare disease genomics, multi-omic integration, machine learning, sleep and circadian biology.">
+<title>Research focus: RNA splicing, long-read sequencing, rare disease genomics, multi-omic integration, machine learning, sleep and circadian biology.</title>
 <g transform="translate(0,0)">
-<rect x="0" y="0" width="322" height="204" rx="22" fill="#161B22"/>
-<line x1="30" y1="58" x2="66" y2="58" stroke="#2997FF" stroke-opacity="0.35" stroke-width="2"/><rect x="30" y="52" width="11" height="12" rx="4" fill="#2997FF"/><rect x="55" y="52" width="11" height="12" rx="4" fill="#2997FF"/><path d="M41,52 Q48,34 55,52" stroke="#2997FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="30" y="116" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#F5F5F7" letter-spacing="-0.4">RNA Splicing</text>
-<text x="30" y="146" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#A1A1A6">Isoform-resolved transcriptomes and</text>
-<text x="30" y="169" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#A1A1A6">alternative splicing quantification.</text>
+<rect x="0.5" y="0.5" width="321" height="195" rx="16" fill="#131922" stroke="#243040" stroke-width="1"/>
+<line x1="28" y1="52" x2="62" y2="52" stroke="#2DD4BF" stroke-opacity="0.35" stroke-width="1.8"/><rect x="28" y="47" width="10" height="10" rx="2.5" fill="#2DD4BF"/><rect x="52" y="47" width="10" height="10" rx="2.5" fill="#2DD4BF"/><path d="M38,47 Q45,32 52,47" stroke="#2DD4BF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="294" y="46" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#64748B" text-anchor="end" letter-spacing="1.0">ISOFORMS</text>
+<text x="28" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#F1F5F9" letter-spacing="-0.3">RNA Splicing</text>
+<text x="28" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#94A3B8">Isoform-resolved transcriptomes and</text>
+<text x="28" y="161" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#94A3B8">alternative splicing quantification.</text>
 </g>
 <g transform="translate(339,0)">
-<rect x="0" y="0" width="322" height="204" rx="22" fill="#161B22"/>
-<path d="M30,50 L30.0,50 L34.5,50 L34.5,41 L39.0,41 L39.0,55 L43.5,55 L43.5,46 L48.0,46 L48.0,60 L52.5,60 L52.5,39 L57.0,39 L57.0,53 L61.5,53 L61.5,57 L66.0,57" stroke="#30D158" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-<text x="30" y="116" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#F5F5F7" letter-spacing="-0.4">Long-read Sequencing</text>
-<text x="30" y="146" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#A1A1A6">Oxford Nanopore full-length cDNA</text>
-<text x="30" y="169" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#A1A1A6">and direct RNA for diagnostics.</text>
+<rect x="0.5" y="0.5" width="321" height="195" rx="16" fill="#131922" stroke="#243040" stroke-width="1"/>
+<path d="M28,46 L28.0,46 L32.2,46 L32.2,38 L36.400000000000006,38 L36.4,50 L40.6,50 L40.6,42 L44.800000000000004,42 L44.8,55 L49.0,55 L49.0,36 L53.2,36 L53.2,49 L57.400000000000006,49 L57.400000000000006,52 L61.60000000000001,52" stroke="#7CB2FF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="294" y="46" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#64748B" text-anchor="end" letter-spacing="1.0">NANOPORE</text>
+<text x="28" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#F1F5F9" letter-spacing="-0.3">Long-read Sequencing</text>
+<text x="28" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#94A3B8">Oxford Nanopore full-length cDNA</text>
+<text x="28" y="161" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#94A3B8">and direct RNA for diagnostics.</text>
 </g>
 <g transform="translate(678,0)">
-<rect x="0" y="0" width="322" height="204" rx="22" fill="#161B22"/>
-<circle cx="48" cy="48" r="14" stroke="#FF453A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="48" cy="48" r="5" fill="#FF453A"/>
-<text x="30" y="116" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#F5F5F7" letter-spacing="-0.4">Rare Disease Genomics</text>
-<text x="30" y="146" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#A1A1A6">Splice variant interpretation in</text>
-<text x="30" y="169" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#A1A1A6">neurodevelopmental disorders.</text>
+<rect x="0.5" y="0.5" width="321" height="195" rx="16" fill="#131922" stroke="#243040" stroke-width="1"/>
+<circle cx="45" cy="45" r="12.5" stroke="#F87171" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="45" cy="45" r="4.5" fill="#F87171"/>
+<text x="294" y="46" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#64748B" text-anchor="end" letter-spacing="1.0">DIAGNOSTICS</text>
+<text x="28" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#F1F5F9" letter-spacing="-0.3">Rare Disease Genomics</text>
+<text x="28" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#94A3B8">Splice variant interpretation in</text>
+<text x="28" y="161" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#94A3B8">neurodevelopmental disorders.</text>
 </g>
-<g transform="translate(0,220)">
-<rect x="0" y="0" width="322" height="204" rx="22" fill="#161B22"/>
-<path d="M48,33 L66,41 L48,49 L30,41 Z" stroke="#BF5AF2" stroke-width="2.2" stroke-linejoin="round" fill="#BF5AF2" fill-opacity="0.10"/><path d="M48,41 L66,49 L48,57 L30,49 Z" stroke="#BF5AF2" stroke-width="2.2" stroke-linejoin="round" fill="#BF5AF2" fill-opacity="0.35"/><path d="M48,49 L66,57 L48,65 L30,57 Z" stroke="#BF5AF2" stroke-width="2.2" stroke-linejoin="round" fill="#BF5AF2" fill-opacity="0.60"/>
-<text x="30" y="116" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#F5F5F7" letter-spacing="-0.4">Multi-omic Integration</text>
-<text x="30" y="146" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#A1A1A6">Joint models across long-read,</text>
-<text x="30" y="169" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#A1A1A6">short-read and single-cell data.</text>
+<g transform="translate(0,212)">
+<rect x="0.5" y="0.5" width="321" height="195" rx="16" fill="#131922" stroke="#243040" stroke-width="1"/>
+<path d="M45,31.0 L62,38.5 L45,46.0 L28,38.5 Z" stroke="#A5B4FC" stroke-width="2" stroke-linejoin="round" fill="#A5B4FC" fill-opacity="0.08"/><path d="M45,38.5 L62,46.0 L45,53.5 L28,46.0 Z" stroke="#A5B4FC" stroke-width="2" stroke-linejoin="round" fill="#A5B4FC" fill-opacity="0.28"/><path d="M45,46.0 L62,53.5 L45,61.0 L28,53.5 Z" stroke="#A5B4FC" stroke-width="2" stroke-linejoin="round" fill="#A5B4FC" fill-opacity="0.48"/>
+<text x="294" y="46" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#64748B" text-anchor="end" letter-spacing="1.0">MULTI-OMIC</text>
+<text x="28" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#F1F5F9" letter-spacing="-0.3">Multi-omic Integration</text>
+<text x="28" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#94A3B8">Joint models across long-read,</text>
+<text x="28" y="161" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#94A3B8">short-read, and single-cell data.</text>
 </g>
-<g transform="translate(339,220)">
-<rect x="0" y="0" width="322" height="204" rx="22" fill="#161B22"/>
-<line x1="33" y1="36" x2="48" y2="48" stroke="#FF9F0A" stroke-width="2"/><line x1="33" y1="60" x2="48" y2="48" stroke="#FF9F0A" stroke-width="2"/><line x1="48" y1="48" x2="63" y2="34" stroke="#FF9F0A" stroke-width="2"/><line x1="48" y1="48" x2="63" y2="62" stroke="#FF9F0A" stroke-width="2"/><circle cx="33" cy="36" r="3.6" fill="#FF9F0A"/><circle cx="33" cy="60" r="3.6" fill="#FF9F0A"/><circle cx="48" cy="48" r="5" fill="#FF9F0A"/><circle cx="63" cy="34" r="3.6" fill="#FF9F0A"/><circle cx="63" cy="62" r="3.6" fill="#FF9F0A"/>
-<text x="30" y="116" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#F5F5F7" letter-spacing="-0.4">Machine Learning</text>
-<text x="30" y="146" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#A1A1A6">Predictive statistical models for</text>
-<text x="30" y="169" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#A1A1A6">high-dimensional genomic data.</text>
+<g transform="translate(339,212)">
+<rect x="0.5" y="0.5" width="321" height="195" rx="16" fill="#131922" stroke="#243040" stroke-width="1"/>
+<line x1="31" y1="34" x2="45" y2="45" stroke="#FBBF24" stroke-width="1.8"/><line x1="31" y1="56" x2="45" y2="45" stroke="#FBBF24" stroke-width="1.8"/><line x1="45" y1="45" x2="59" y2="32" stroke="#FBBF24" stroke-width="1.8"/><line x1="45" y1="45" x2="59" y2="58" stroke="#FBBF24" stroke-width="1.8"/><circle cx="31" cy="34" r="3.2" fill="#FBBF24"/><circle cx="31" cy="56" r="3.2" fill="#FBBF24"/><circle cx="45" cy="45" r="4.4" fill="#FBBF24"/><circle cx="59" cy="32" r="3.2" fill="#FBBF24"/><circle cx="59" cy="58" r="3.2" fill="#FBBF24"/>
+<text x="294" y="46" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#64748B" text-anchor="end" letter-spacing="1.0">MODELING</text>
+<text x="28" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#F1F5F9" letter-spacing="-0.3">Machine Learning</text>
+<text x="28" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#94A3B8">Predictive statistical models for</text>
+<text x="28" y="161" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#94A3B8">high-dimensional genomic data.</text>
 </g>
-<g transform="translate(678,220)">
-<rect x="0" y="0" width="322" height="204" rx="22" fill="#161B22"/>
-<path d="M60,57 A15,15 0 1 1 47,32 A11.5,11.5 0 0 0 60,57 Z" fill="#64D2FF"/>
-<text x="30" y="116" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#F5F5F7" letter-spacing="-0.4">Sleep &amp; Circadian Biology</text>
-<text x="30" y="146" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#A1A1A6">RNA processing, glia and circadian</text>
-<text x="30" y="169" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#A1A1A6">rhythms. My neuroscience roots.</text>
+<g transform="translate(678,212)">
+<rect x="0.5" y="0.5" width="321" height="195" rx="16" fill="#131922" stroke="#243040" stroke-width="1"/>
+<path d="M56,53 A13.5,13.5 0 1 1 44,31 A10.5,10.5 0 0 0 56,53 Z" fill="#CBD5E1"/>
+<text x="294" y="46" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#64748B" text-anchor="end" letter-spacing="1.0">NEUROSCIENCE</text>
+<text x="28" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#F1F5F9" letter-spacing="-0.3">Sleep &amp; Circadian Biology</text>
+<text x="28" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#94A3B8">RNA processing, glia, and circadian</text>
+<text x="28" y="161" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#94A3B8">rhythms — my neuroscience roots.</text>
 </g>
 </svg>

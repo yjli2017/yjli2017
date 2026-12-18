@@ -1,48 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330" role="img" aria-label="Toolkit: Python, R, statistics, Bash, Linux, Git; long-read and single-cell RNA-seq, splicing analysis, machine learning; Snakemake, HPC/SLURM, Jupyter, RStudio.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 324" width="1000" height="324" role="img" aria-label="Toolkit: Python, R, statistics, Bash, Linux, Git; long-read and single-cell RNA-seq, splicing analysis, machine learning; Snakemake, HPC/SLURM, Jupyter, RStudio.">
 <title>Toolkit: Python, R, statistics, Bash, Linux, Git; long-read and single-cell RNA-seq, splicing analysis, machine learning; Snakemake, HPC/SLURM, Jupyter, RStudio.</title>
 <g transform="translate(0,0)">
-<rect x="0" y="0" width="322" height="330" rx="22" fill="#F5F5F7"/>
-<text x="30" y="48" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#6E6E73">Languages</text>
-<text x="30" y="98" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1D1D1F" letter-spacing="-0.3">Python · R</text>
-<text x="30" y="120" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#6E6E73">Analysis &amp; Bioconductor</text>
-<line x1="30" y1="134" x2="292" y2="134" stroke="#D2D2D7" stroke-width="1"/>
-<text x="30" y="162" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1D1D1F" letter-spacing="-0.3">Statistics</text>
-<text x="30" y="184" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#6E6E73">Modeling &amp; inference</text>
-<line x1="30" y1="198" x2="292" y2="198" stroke="#D2D2D7" stroke-width="1"/>
-<text x="30" y="226" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1D1D1F" letter-spacing="-0.3">Bash · Linux</text>
-<text x="30" y="248" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#6E6E73">Cluster automation</text>
-<line x1="30" y1="262" x2="292" y2="262" stroke="#D2D2D7" stroke-width="1"/>
-<text x="30" y="290" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1D1D1F" letter-spacing="-0.3">Git</text>
-<text x="30" y="312" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#6E6E73">Version control</text>
+<rect x="0.5" y="0.5" width="321" height="323" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#1B365D" letter-spacing="1.5">LANGUAGES</text>
+<text x="28" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" letter-spacing="-0.2">Python · R</text>
+<text x="28" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569">Analysis &amp; Bioconductor</text>
+<line x1="28" y1="127" x2="294" y2="127" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" letter-spacing="-0.2">Statistics</text>
+<text x="28" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569">Modeling &amp; inference</text>
+<line x1="28" y1="190" x2="294" y2="190" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="217" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" letter-spacing="-0.2">Bash · Linux</text>
+<text x="28" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569">Cluster automation</text>
+<line x1="28" y1="253" x2="294" y2="253" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" letter-spacing="-0.2">Git</text>
+<text x="28" y="301" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569">Version control</text>
 </g>
 <g transform="translate(339,0)">
-<rect x="0" y="0" width="322" height="330" rx="22" fill="#F5F5F7"/>
-<text x="30" y="48" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#6E6E73">Genomics</text>
-<text x="30" y="98" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1D1D1F" letter-spacing="-0.3">Long-read RNA-seq</text>
-<text x="30" y="120" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#6E6E73">Oxford Nanopore · isoforms</text>
-<line x1="30" y1="134" x2="292" y2="134" stroke="#D2D2D7" stroke-width="1"/>
-<text x="30" y="162" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1D1D1F" letter-spacing="-0.3">Single-cell RNA-seq</text>
-<text x="30" y="184" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#6E6E73">scRNA-seq</text>
-<line x1="30" y1="198" x2="292" y2="198" stroke="#D2D2D7" stroke-width="1"/>
-<text x="30" y="226" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1D1D1F" letter-spacing="-0.3">Splicing analysis</text>
-<text x="30" y="248" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#6E6E73">Junctions · PSI</text>
-<line x1="30" y1="262" x2="292" y2="262" stroke="#D2D2D7" stroke-width="1"/>
-<text x="30" y="290" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1D1D1F" letter-spacing="-0.3">Machine learning</text>
-<text x="30" y="312" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#6E6E73">scikit-learn</text>
+<rect x="0.5" y="0.5" width="321" height="323" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0F766E" letter-spacing="1.5">GENOMICS</text>
+<text x="28" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" letter-spacing="-0.2">Long-read RNA-seq</text>
+<text x="28" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569">Oxford Nanopore · isoforms</text>
+<line x1="28" y1="127" x2="294" y2="127" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" letter-spacing="-0.2">Single-cell RNA-seq</text>
+<text x="28" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569">scRNA-seq</text>
+<line x1="28" y1="190" x2="294" y2="190" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="217" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" letter-spacing="-0.2">Splicing analysis</text>
+<text x="28" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569">Junctions · PSI</text>
+<line x1="28" y1="253" x2="294" y2="253" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" letter-spacing="-0.2">Machine learning</text>
+<text x="28" y="301" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569">scikit-learn</text>
 </g>
 <g transform="translate(678,0)">
-<rect x="0" y="0" width="322" height="330" rx="22" fill="#F5F5F7"/>
-<text x="30" y="48" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#6E6E73">Infrastructure</text>
-<text x="30" y="98" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1D1D1F" letter-spacing="-0.3">Snakemake</text>
-<text x="30" y="120" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#6E6E73">Reproducible pipelines</text>
-<line x1="30" y1="134" x2="292" y2="134" stroke="#D2D2D7" stroke-width="1"/>
-<text x="30" y="162" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1D1D1F" letter-spacing="-0.3">HPC · SLURM</text>
-<text x="30" y="184" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#6E6E73">Cluster compute</text>
-<line x1="30" y1="198" x2="292" y2="198" stroke="#D2D2D7" stroke-width="1"/>
-<text x="30" y="226" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1D1D1F" letter-spacing="-0.3">Jupyter</text>
-<text x="30" y="248" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#6E6E73">Interactive notebooks</text>
-<line x1="30" y1="262" x2="292" y2="262" stroke="#D2D2D7" stroke-width="1"/>
-<text x="30" y="290" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1D1D1F" letter-spacing="-0.3">RStudio</text>
-<text x="30" y="312" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#6E6E73">Statistical modeling</text>
+<rect x="0.5" y="0.5" width="321" height="323" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#9E1B32" letter-spacing="1.5">INFRASTRUCTURE</text>
+<text x="28" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" letter-spacing="-0.2">Snakemake</text>
+<text x="28" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569">Reproducible pipelines</text>
+<line x1="28" y1="127" x2="294" y2="127" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" letter-spacing="-0.2">HPC · SLURM</text>
+<text x="28" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569">Cluster compute</text>
+<line x1="28" y1="190" x2="294" y2="190" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="217" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" letter-spacing="-0.2">Jupyter</text>
+<text x="28" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569">Interactive notebooks</text>
+<line x1="28" y1="253" x2="294" y2="253" stroke="#E2E8F0" stroke-width="1"/>
+<text x="28" y="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0F172A" letter-spacing="-0.2">RStudio</text>
+<text x="28" y="301" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569">Statistical modeling</text>
 </g>
 </svg>
