@@ -27,10 +27,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/splicing-showcase.svg" width="100%" alt="Isoform-Resolved Splicing View — Sashimi Junctions and Full-Length Oxford Nanopore Reads"/>
-</p>
-
-<p align="center">
   <img src="assets/divider.svg" width="100%" alt=""/>
 </p>
 
@@ -47,7 +43,7 @@
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,r,bash,linux,git,vscode&theme=light" alt="Python, R, Bash, Linux, Git, VS Code"/>
+  <img src="https://skillicons.dev/icons?i=python,r,bash,linux,git&theme=light" alt="Python, R, Bash, Linux, Git"/>
 </p>
 
 <p align="center">
