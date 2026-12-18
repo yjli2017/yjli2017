@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 142" width="1200" height="142" role="img" aria-label="Yongjun Li — Footer">
+  <defs>
+    <clipPath id="fClip"><rect x="0" y="0" width="1200" height="142" rx="16"/></clipPath>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050E24"/>
+      <stop offset="55%" stop-color="#011F5B"/>
+      <stop offset="100%" stop-color="#4A0A1E"/>
+    </linearGradient>
+    <linearGradient id="fWave1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#990000" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#011F5B" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#990000" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="fWave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#011F5B" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#6B0A23" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#011F5B" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="fTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#990000"/>
+      <stop offset="50%" stop-color="#82AFD3"/>
+      <stop offset="100%" stop-color="#990000"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .wv1 { animation: wScroll1 14s linear infinite; }
+    .wv2 { animation: wScroll2 10s linear infinite; }
+    @keyframes wScroll1 { from { transform: translateX(0); } to { transform: translateX(-600px); } }
+    @keyframes wScroll2 { from { transform: translateX(-600px); } to { transform: translateX(0); } }
+    @media (prefers-reduced-motion: reduce) { .wv1, .wv2 { animation: none; } }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="142" fill="url(#fBg)"/>
+    <rect x="0" y="0" width="1200" height="3" fill="url(#fTop)"/>
+
+    <!-- Drifting layered circadian / transcriptomic waves -->
+    <path class="wv1" d="M0,142 L0,56.0 L20,58.9 L40,61.7 L60,64.2 L80,66.4 L100,68.1 L120,69.3 L140,69.9 L160,69.9 L180,69.3 L200,68.1 L220,66.4 L240,64.2 L260,61.7 L280,58.9 L300,56.0 L320,53.1 L340,50.3 L360,47.8 L380,45.6 L400,43.9 L420,42.7 L440,42.1 L460,42.1 L480,42.7 L500,43.9 L520,45.6 L540,47.8 L560,50.3 L580,53.1 L600,56.0 L620,58.9 L640,61.7 L660,64.2 L680,66.4 L700,68.1 L720,69.3 L740,69.9 L760,69.9 L780,69.3 L800,68.1 L820,66.4 L840,64.2 L860,61.7 L880,58.9 L900,56.0 L920,53.1 L940,50.3 L960,47.8 L980,45.6 L1000,43.9 L1020,42.7 L1040,42.1 L1060,42.1 L1080,42.7 L1100,43.9 L1120,45.6 L1140,47.8 L1160,50.3 L1180,53.1 L1200,56.0 L1220,58.9 L1240,61.7 L1260,64.2 L1280,66.4 L1300,68.1 L1320,69.3 L1340,69.9 L1360,69.9 L1380,69.3 L1400,68.1 L1420,66.4 L1440,64.2 L1460,61.7 L1480,58.9 L1500,56.0 L1520,53.1 L1540,50.3 L1560,47.8 L1580,45.6 L1600,43.9 L1620,42.7 L1640,42.1 L1660,42.1 L1680,42.7 L1700,43.9 L1720,45.6 L1740,47.8 L1760,50.3 L1780,53.1 L1800,56.0 L1800,142 Z" fill="url(#fWave1)"/>
+    <path class="wv2" d="M0,142 L0,77.7 L20,76.0 L40,74.0 L60,71.7 L80,69.2 L100,66.7 L120,64.3 L140,62.0 L160,60.0 L180,58.3 L200,57.0 L220,56.3 L240,56.0 L260,56.3 L280,57.0 L300,58.3 L320,60.0 L340,62.0 L360,64.3 L380,66.8 L400,69.3 L420,71.7 L440,74.0 L460,76.0 L480,77.7 L500,79.0 L520,79.7 L540,80.0 L560,79.7 L580,79.0 L600,77.7 L620,76.0 L640,74.0 L660,71.7 L680,69.2 L700,66.7 L720,64.3 L740,62.0 L760,60.0 L780,58.3 L800,57.0 L820,56.3 L840,56.0 L860,56.3 L880,57.0 L900,58.3 L920,60.0 L940,62.0 L960,64.3 L980,66.8 L1000,69.3 L1020,71.7 L1040,74.0 L1060,76.0 L1080,77.7 L1100,79.0 L1120,79.7 L1140,80.0 L1160,79.7 L1180,79.0 L1200,77.7 L1220,76.0 L1240,74.0 L1260,71.7 L1280,69.2 L1300,66.7 L1320,64.3 L1340,62.0 L1360,60.0 L1380,58.3 L1400,57.0 L1420,56.3 L1440,56.0 L1460,56.3 L1480,57.0 L1500,58.3 L1520,60.0 L1540,62.0 L1560,64.3 L1580,66.8 L1600,69.3 L1620,71.7 L1640,74.0 L1660,76.0 L1680,77.7 L1700,79.0 L1720,79.7 L1740,80.0 L1760,79.7 L1780,79.0 L1800,77.7 L1800,142 Z" fill="url(#fWave2)"/>
+
+    <!-- Subtle starfield dots -->
+    <circle cx="140" cy="30" r="1.5" fill="#82AFD3" fill-opacity="0.6"/>
+    <circle cx="310" cy="24" r="1.2" fill="#FF6B7A" fill-opacity="0.55"/>
+    <circle cx="910" cy="26" r="1.5" fill="#82AFD3" fill-opacity="0.6"/>
+    <circle cx="1070" cy="34" r="1.3" fill="#F4C467" fill-opacity="0.5"/>
+
+    <!-- Centered Footer Copy -->
+    <text x="600" y="76" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.4" fill="#FFFFFF">Yongjun Li  ·  Bioinformatics Scientist</text>
+    <text x="600" y="102" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="0.6" fill="#B6D8F2">Long-read Transcriptomics · RNA Splicing · Rare Disease Genomics</text>
+    <text x="600" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8EAAD0">Opinions expressed are solely my own  ·  Last updated 12/17/2026</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="141" rx="16" fill="none" stroke="#82AFD3" stroke-opacity="0.22" stroke-width="1"/>
+</svg>

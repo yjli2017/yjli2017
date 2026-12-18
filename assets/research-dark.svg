@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-label="Research Focus Bento Grid">
+  <defs>
+    <radialGradient id="cGlowBlue" cx="0.12" cy="0.12" r="0.65">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cGlowRed" cx="0.12" cy="0.12" r="0.65">
+      <stop offset="0%" stop-color="#C8102E" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#C8102E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .ic-dash { stroke-dasharray: 4 3; animation: icDash 2.4s linear infinite; }
+    @keyframes icDash { to { stroke-dashoffset: -14; } }
+    .ic-pulse { animation: icPulse 2.8s ease-in-out infinite; }
+    @keyframes icPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    @media (prefers-reduced-motion: reduce) { .ic-dash, .ic-pulse { animation: none; } }
+  </style>
+  
+    <g transform="translate(0, 0)">
+      <rect width="386" height="184" rx="14" fill="#111C33" stroke="#22365E" stroke-width="1"/>
+      <rect width="386" height="184" rx="14" fill="url(#cGlowBlue)"/>
+      <!-- Top corner accent bar -->
+      <rect x="20" y="0" width="64" height="3.5" rx="1.75" fill="#2B6CB0"/>
+
+      <!-- Icon Box -->
+      <g transform="translate(20, 22)">
+        <rect width="44" height="44" rx="11" fill="#162544" stroke="#2B4474" stroke-width="1"/>
+        
+        <line x1="7" y1="27" x2="37" y2="27" stroke="#82AFD3" stroke-width="2"/>
+        <rect x="7" y="22" width="9" height="10" rx="2" fill="#82AFD3"/>
+        <rect x="28" y="22" width="9" height="10" rx="2" fill="#82AFD3"/>
+        <path class="ic-dash" d="M 16 22 Q 22 9 28 22" fill="none" stroke="#FF4D5E" stroke-width="2.2" stroke-linecap="round"/>
+      </g>
+
+      <!-- Tag Pill top-right -->
+      <rect x="230" y="26" width="136" height="22" rx="11" fill="#162544" stroke="#2B4474" stroke-width="1"/>
+      <text x="298" y="40.5" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#B6D8F2">ISOFORM DISCOVERY</text>
+
+      <!-- Title & Description -->
+      <text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#F0F6FC">RNA Splicing</text>
+      <text x="20" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A5BCD9">Isoform-resolved transcriptomics &amp;</text>
+      <text x="20" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A5BCD9">alternative splicing quantification</text>
+
+      <!-- Subtle bottom decorative track -->
+      <line x1="20" y1="164" x2="366" y2="164" stroke="#22365E" stroke-width="1"/>
+      <circle cx="24" cy="164" r="2.5" fill="#2B6CB0"/>
+      <circle cx="362" cy="164" r="2.5" fill="#35538C"/>
+    </g>
+    <g transform="translate(407, 0)">
+      <rect width="386" height="184" rx="14" fill="#111C33" stroke="#22365E" stroke-width="1"/>
+      <rect width="386" height="184" rx="14" fill="url(#cGlowRed)"/>
+      <!-- Top corner accent bar -->
+      <rect x="20" y="0" width="64" height="3.5" rx="1.75" fill="#E63946"/>
+
+      <!-- Icon Box -->
+      <g transform="translate(20, 22)">
+        <rect width="44" height="44" rx="11" fill="#2B1120" stroke="#7A1E32" stroke-width="1"/>
+        
+        <path d="M 10 14 L 18 14 L 16 30 L 10 30" fill="none" stroke="#82AFD3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 34 14 L 26 14 L 28 30 L 34 30" fill="none" stroke="#82AFD3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path class="ic-pulse" d="M 22 7 C 20 13, 24 19, 22 25 C 20 31, 24 34, 22 37" fill="none" stroke="#FF4D5E" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+
+      <!-- Tag Pill top-right -->
+      <rect x="230" y="26" width="136" height="22" rx="11" fill="#2B1120" stroke="#7A1E32" stroke-width="1"/>
+      <text x="298" y="40.5" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#FF4D5E">OXFORD NANOPORE</text>
+
+      <!-- Title & Description -->
+      <text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#F0F6FC">Long-read Sequencing</text>
+      <text x="20" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A5BCD9">Oxford Nanopore full-length cDNA &amp;</text>
+      <text x="20" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A5BCD9">direct RNA for clinical diagnostics</text>
+
+      <!-- Subtle bottom decorative track -->
+      <line x1="20" y1="164" x2="366" y2="164" stroke="#22365E" stroke-width="1"/>
+      <circle cx="24" cy="164" r="2.5" fill="#E63946"/>
+      <circle cx="362" cy="164" r="2.5" fill="#35538C"/>
+    </g>
+    <g transform="translate(814, 0)">
+      <rect width="386" height="184" rx="14" fill="#111C33" stroke="#22365E" stroke-width="1"/>
+      <rect width="386" height="184" rx="14" fill="url(#cGlowBlue)"/>
+      <!-- Top corner accent bar -->
+      <rect x="20" y="0" width="64" height="3.5" rx="1.75" fill="#2B6CB0"/>
+
+      <!-- Icon Box -->
+      <g transform="translate(20, 22)">
+        <rect width="44" height="44" rx="11" fill="#162544" stroke="#2B4474" stroke-width="1"/>
+        
+        <circle cx="22" cy="22" r="12" fill="none" stroke="#82AFD3" stroke-width="2" stroke-dasharray="4 3"/>
+        <line x1="22" y1="7" x2="22" y2="13" stroke="#82AFD3" stroke-width="2" stroke-linecap="round"/>
+        <line x1="22" y1="31" x2="22" y2="37" stroke="#82AFD3" stroke-width="2" stroke-linecap="round"/>
+        <line x1="7" y1="22" x2="13" y2="22" stroke="#82AFD3" stroke-width="2" stroke-linecap="round"/>
+        <line x1="31" y1="22" x2="37" y2="22" stroke="#82AFD3" stroke-width="2" stroke-linecap="round"/>
+        <circle class="ic-pulse" cx="22" cy="22" r="4.5" fill="#FF4D5E"/>
+      </g>
+
+      <!-- Tag Pill top-right -->
+      <rect x="230" y="26" width="136" height="22" rx="11" fill="#162544" stroke="#2B4474" stroke-width="1"/>
+      <text x="298" y="40.5" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#B6D8F2">CLINICAL GENOMICS</text>
+
+      <!-- Title & Description -->
+      <text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#F0F6FC">Rare Disease Genomics</text>
+      <text x="20" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A5BCD9">Splice-altering variant interpretation</text>
+      <text x="20" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A5BCD9">in neurodevelopmental disorders</text>
+
+      <!-- Subtle bottom decorative track -->
+      <line x1="20" y1="164" x2="366" y2="164" stroke="#22365E" stroke-width="1"/>
+      <circle cx="24" cy="164" r="2.5" fill="#2B6CB0"/>
+      <circle cx="362" cy="164" r="2.5" fill="#35538C"/>
+    </g>
+    <g transform="translate(0, 206)">
+      <rect width="386" height="184" rx="14" fill="#111C33" stroke="#22365E" stroke-width="1"/>
+      <rect width="386" height="184" rx="14" fill="url(#cGlowRed)"/>
+      <!-- Top corner accent bar -->
+      <rect x="20" y="0" width="64" height="3.5" rx="1.75" fill="#E63946"/>
+
+      <!-- Icon Box -->
+      <g transform="translate(20, 22)">
+        <rect width="44" height="44" rx="11" fill="#2B1120" stroke="#7A1E32" stroke-width="1"/>
+        
+        <polygon points="22,9 35,15.5 22,22 9,15.5" fill="#82AFD3" fill-opacity="0.28" stroke="#82AFD3" stroke-width="1.8" stroke-linejoin="round"/>
+        <polyline points="9,22 22,28.5 35,22" fill="none" stroke="#FF4D5E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <polyline points="9,28.5 22,35 35,28.5" fill="none" stroke="#82AFD3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Tag Pill top-right -->
+      <rect x="230" y="26" width="136" height="22" rx="11" fill="#2B1120" stroke="#7A1E32" stroke-width="1"/>
+      <text x="298" y="40.5" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#FF4D5E">LR + SR + scRNA</text>
+
+      <!-- Title & Description -->
+      <text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#F0F6FC">Multi-omic Integration</text>
+      <text x="20" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A5BCD9">Joint modeling across long-read,</text>
+      <text x="20" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A5BCD9">short-read &amp; single-cell transcriptomes</text>
+
+      <!-- Subtle bottom decorative track -->
+      <line x1="20" y1="164" x2="366" y2="164" stroke="#22365E" stroke-width="1"/>
+      <circle cx="24" cy="164" r="2.5" fill="#E63946"/>
+      <circle cx="362" cy="164" r="2.5" fill="#35538C"/>
+    </g>
+    <g transform="translate(407, 206)">
+      <rect width="386" height="184" rx="14" fill="#111C33" stroke="#22365E" stroke-width="1"/>
+      <rect width="386" height="184" rx="14" fill="url(#cGlowBlue)"/>
+      <!-- Top corner accent bar -->
+      <rect x="20" y="0" width="64" height="3.5" rx="1.75" fill="#2B6CB0"/>
+
+      <!-- Icon Box -->
+      <g transform="translate(20, 22)">
+        <rect width="44" height="44" rx="11" fill="#162544" stroke="#2B4474" stroke-width="1"/>
+        
+        <line x1="12" y1="14" x2="22" y2="22" stroke="#82AFD3" stroke-opacity="0.7" stroke-width="1.6"/>
+        <line x1="12" y1="30" x2="22" y2="22" stroke="#82AFD3" stroke-opacity="0.7" stroke-width="1.6"/>
+        <line x1="22" y1="22" x2="33" y2="14" stroke="#FF4D5E" stroke-width="1.8"/>
+        <line x1="22" y1="22" x2="33" y2="30" stroke="#82AFD3" stroke-opacity="0.7" stroke-width="1.6"/>
+        <circle cx="12" cy="14" r="3.2" fill="#82AFD3"/>
+        <circle cx="12" cy="30" r="3.2" fill="#82AFD3"/>
+        <circle class="ic-pulse" cx="22" cy="22" r="4" fill="#FF4D5E"/>
+        <circle cx="33" cy="14" r="3.2" fill="#82AFD3"/>
+        <circle cx="33" cy="30" r="3.2" fill="#82AFD3"/>
+      </g>
+
+      <!-- Tag Pill top-right -->
+      <rect x="230" y="26" width="136" height="22" rx="11" fill="#162544" stroke="#2B4474" stroke-width="1"/>
+      <text x="298" y="40.5" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#B6D8F2">PREDICTIVE MODELS</text>
+
+      <!-- Title & Description -->
+      <text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#F0F6FC">Machine Learning</text>
+      <text x="20" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A5BCD9">Predictive statistical &amp; ML models</text>
+      <text x="20" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A5BCD9">for high-dimensional genomic data</text>
+
+      <!-- Subtle bottom decorative track -->
+      <line x1="20" y1="164" x2="366" y2="164" stroke="#22365E" stroke-width="1"/>
+      <circle cx="24" cy="164" r="2.5" fill="#2B6CB0"/>
+      <circle cx="362" cy="164" r="2.5" fill="#35538C"/>
+    </g>
+    <g transform="translate(814, 206)">
+      <rect width="386" height="184" rx="14" fill="#111C33" stroke="#22365E" stroke-width="1"/>
+      <rect width="386" height="184" rx="14" fill="url(#cGlowRed)"/>
+      <!-- Top corner accent bar -->
+      <rect x="20" y="0" width="64" height="3.5" rx="1.75" fill="#E63946"/>
+
+      <!-- Icon Box -->
+      <g transform="translate(20, 22)">
+        <rect width="44" height="44" rx="11" fill="#2B1120" stroke="#7A1E32" stroke-width="1"/>
+        
+        <path d="M 16 11 A 9 9 0 1 0 26 23 A 7 7 0 1 1 16 11 Z" fill="#82AFD3" fill-opacity="0.88"/>
+        <path d="M 8 32 Q 15 24, 22 32 T 36 32" fill="none" stroke="#FF4D5E" stroke-width="2.2" stroke-linecap="round"/>
+        <circle class="ic-pulse" cx="29" cy="35" r="2.3" fill="#F4C467"/>
+      </g>
+
+      <!-- Tag Pill top-right -->
+      <rect x="230" y="26" width="136" height="22" rx="11" fill="#2B1120" stroke="#7A1E32" stroke-width="1"/>
+      <text x="298" y="40.5" text-anchor="middle" font-family="Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#FF4D5E">NEUROSCIENCE ROOTS</text>
+
+      <!-- Title & Description -->
+      <text x="20" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#F0F6FC">Sleep &amp; Circadian Biology</text>
+      <text x="20" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A5BCD9">Molecular RNA processing, glia &amp;</text>
+      <text x="20" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A5BCD9">circadian rhythms — neuroscience roots</text>
+
+      <!-- Subtle bottom decorative track -->
+      <line x1="20" y1="164" x2="366" y2="164" stroke="#22365E" stroke-width="1"/>
+      <circle cx="24" cy="164" r="2.5" fill="#E63946"/>
+      <circle cx="362" cy="164" r="2.5" fill="#35538C"/>
+    </g>
+</svg>

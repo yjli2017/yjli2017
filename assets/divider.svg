@@ -1,17 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 12" width="1200" height="12" preserveAspectRatio="none" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 26" width="1200" height="26" aria-hidden="true">
   <defs>
-    <linearGradient id="g" x1="0" x2="2400" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#011F5B"/>
-      <stop offset="0.25" stop-color="#990000"/>
-      <stop offset="0.5" stop-color="#011F5B"/>
-      <stop offset="0.75" stop-color="#990000"/>
-      <stop offset="1" stop-color="#011F5B"/>
+    <linearGradient id="divGrad" x1="0" y1="0" x2="2400" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#011F5B" stop-opacity="0.15"/>
+      <stop offset="20%" stop-color="#82AFD3" stop-opacity="0.85"/>
+      <stop offset="35%" stop-color="#990000" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#011F5B" stop-opacity="0.15"/>
+      <stop offset="70%" stop-color="#82AFD3" stop-opacity="0.85"/>
+      <stop offset="85%" stop-color="#990000" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#011F5B" stop-opacity="0.15"/>
     </linearGradient>
+    <clipPath id="lineClip"><rect x="40" y="11" width="1120" height="4" rx="2"/></clipPath>
   </defs>
   <style>
-    .flow { animation: flow 6s linear infinite; }
-    @keyframes flow { to { transform: translateX(-1200px); } }
-    @media (prefers-reduced-motion: reduce) { .flow { animation: none; } }
+    .flow { animation: divFlow 5.5s linear infinite; }
+    @keyframes divFlow { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
+    .ex-pulse { animation: exPulse 3.2s ease-in-out infinite; }
+    @keyframes exPulse { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.55; } }
+    @media (prefers-reduced-motion: reduce) { .flow, .ex-pulse { animation: none; } }
   </style>
-  <rect class="flow" x="0" y="4" width="2400" height="4" rx="2" fill="url(#g)"/>
+  <!-- Intron backbone -->
+  <g clip-path="url(#lineClip)">
+    <rect class="flow" x="0" y="11" width="2400" height="4" fill="url(#divGrad)"/>
+  </g>
+  <!-- Subtle central exon motif & splice arc -->
+  <path d="M 556 11 Q 600 1 644 11" fill="none" stroke="#990000" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <rect class="ex-pulse" x="530" y="8" width="26" height="10" rx="3" fill="#011F5B" stroke="#82AFD3" stroke-width="1"/>
+  <rect class="ex-pulse" x="588" y="8" width="24" height="10" rx="3" fill="#990000" stroke="#FF6B7A" stroke-width="1"/>
+  <rect class="ex-pulse" x="644" y="8" width="26" height="10" rx="3" fill="#011F5B" stroke="#82AFD3" stroke-width="1"/>
 </svg>
