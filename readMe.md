@@ -3,91 +3,86 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" width="100%" alt="Yongjun Li — Bioinformatics Scientist. Long-read transcriptomics, RNA splicing and rare disease genomics.">
+    <img src="assets/header-light.svg" width="100%" alt="Yongjun Li — Bioinformatics Scientist. Decoding full-length transcriptomes to illuminate rare genetic disease.">
   </picture>
 </p>
 
 <p align="center">
-  <a href="mailto:yongjunli2017@gmail.com"><img src="https://img.shields.io/badge/Email-yongjunli2017%40gmail.com-0969DA?style=for-the-badge&logo=gmail&logoColor=white&labelColor=24292F" alt="Email"></a>
-  <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Li+Yongjun%5BAuthor%5D+AND+Philadelphia%5BAffiliation%5D&sort=date"><img src="https://img.shields.io/badge/PubMed-Publications-1A7F37?style=for-the-badge&logo=pubmed&logoColor=white&labelColor=24292F" alt="PubMed publications"></a>
-  <a href="https://github.com/yjli2017?tab=followers"><img src="https://img.shields.io/github/followers/yjli2017?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=8250DF&labelColor=24292F" alt="GitHub followers"></a>
+  <a href="mailto:yongjunli2017@gmail.com"><img src="assets/cta-email.svg" height="44" alt="Get in touch"></a>
+  &nbsp;&nbsp;
+  <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Li+Yongjun%5BAuthor%5D+AND+Philadelphia%5BAffiliation%5D&sort=date"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-publications-dark.svg"><img src="assets/cta-publications-light.svg" height="44" alt="View publications"></picture></a>
 </p>
 
-<br>
+<br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-about-dark.svg">
-  <img src="assets/section-about-light.svg" width="100%" alt="About">
+  <img src="assets/section-about-light.svg" width="100%" alt="About. The short version.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
-  <img src="assets/about-light.svg" width="100%" alt="Decoding full-length transcriptomes to illuminate rare genetic disease. I combine long-read sequencing, short-read RNA-seq and single-cell transcriptomics to build isoform-resolved maps and uncover the splicing mechanisms behind neurodevelopmental and rare genetic disorders. Ph.D., University of Pennsylvania; M.S., The Wharton School.">
+  <img src="assets/about-light.svg" width="100%" alt="Long reads. Full isoforms. Clearer answers for rare disease. I combine long-read sequencing, short-read RNA-seq and single-cell transcriptomics to build isoform-resolved maps and uncover the splicing mechanisms behind neurodevelopmental and rare genetic disorders. Ph.D., University of Pennsylvania; M.S., The Wharton School.">
 </picture>
 
-<br>
+<br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-research-dark.svg">
-  <img src="assets/section-research-light.svg" width="100%" alt="Research focus">
+  <img src="assets/section-research-light.svg" width="100%" alt="Research. Where RNA meets computation.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/research-dark.svg">
-  <img src="assets/research-light.svg" width="100%" alt="Research focus: RNA splicing, long-read sequencing, rare disease genomics, multi-omic integration, machine learning, sleep and circadian biology.">
+  <img src="assets/research-light.svg" width="100%" alt="Research: RNA splicing, long-read sequencing, rare disease genomics, multi-omic integration, machine learning, sleep and circadian biology.">
 </picture>
 
-<br>
+<br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-toolkit-dark.svg">
-  <img src="assets/section-toolkit-light.svg" width="100%" alt="Toolkit">
+  <img src="assets/section-toolkit-light.svg" width="100%" alt="Toolkit. The tools behind the work.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg">
-  <img src="assets/tech-light.svg" width="100%" alt="Toolkit: Python, R, Bash, Linux, Statistics, Git; long-read and single-cell RNA-seq, splicing analysis, machine learning; Snakemake, HPC/SLURM, Jupyter, RStudio.">
+  <img src="assets/tech-light.svg" width="100%" alt="Toolkit: Python, R, statistics, Bash, Linux, Git; long-read and single-cell RNA-seq, splicing analysis, machine learning; Snakemake, HPC/SLURM, Jupyter, RStudio.">
 </picture>
 
-<br>
+<br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-publications-dark.svg">
-  <img src="assets/section-publications-light.svg" width="100%" alt="Selected publications">
+  <img src="assets/section-publications-light.svg" width="100%" alt="Publications. Selected work.">
 </picture>
-
-<sub>★ = first author &nbsp;·&nbsp; 10 selected papers &nbsp;·&nbsp; <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Li+Yongjun%5BAuthor%5D+AND+Philadelphia%5BAffiliation%5D&sort=date">Full record on PubMed ↗</a></sub>
 
 | Year | Publication | Journal |
 |:---:|:---|:---|
-| **2026** | **Inducible, split base editors for in vivo cancer functional genomics.**<br><sub>Ren D, …, **Li Y**, … Shi J. &nbsp;[doi ↗](https://doi.org/10.1038/s41587-026-03077-5)</sub> | *Nat Biotechnol* |
-| **2025** | **Sleep drive, not total sleep amount, increases seizure risk.**<br><sub>Cuddapah VA, …, **Li Y**, … &nbsp;[doi ↗](https://doi.org/10.1038/s41467-025-62311-x)</sub> | *Nat Commun* |
-| **2025** | **The microbiome interacts with the circadian clock and dietary composition to regulate metabolite cycling in the *Drosophila* gut.**<br><sub>Zhang Y, …, **Li Y**, … Sehgal A. &nbsp;[doi ↗](https://doi.org/10.7554/eLife.97130)</sub> | *eLife* |
-| **2025** | **A carnitine transporter at the blood–brain barrier modulates sleep via glial lipid metabolism in *Drosophila*.**<br><sub>Avila A, …, **Li Y**, … &nbsp;[doi ↗](https://doi.org/10.1073/pnas.2421178122)</sub> | *PNAS* |
-| **2024** ★ | **Modulation of RNA processing genes during sleep-dependent memory.**<br><sub>**Li Y**, … &nbsp;[doi ↗](https://doi.org/10.7554/eLife.89023)</sub> | *eLife* |
-| **2023** ★ | **Ecdysone acts through cortex glia to regulate sleep in *Drosophila*.**<br><sub>**Li Y**, … &nbsp;[doi ↗](https://doi.org/10.7554/eLife.81723)</sub> | *eLife* |
+| 2026 | **Inducible, split base editors for in vivo cancer functional genomics.**<br><sub>Ren D, …, **Li Y**, … Shi J. &nbsp;[Read ›](https://doi.org/10.1038/s41587-026-03077-5)</sub> | *Nat Biotechnol* |
+| 2025 | **Sleep drive, not total sleep amount, increases seizure risk.**<br><sub>Cuddapah VA, …, **Li Y**, … &nbsp;[Read ›](https://doi.org/10.1038/s41467-025-62311-x)</sub> | *Nat Commun* |
+| 2025 | **The microbiome interacts with the circadian clock and dietary composition to regulate metabolite cycling in the *Drosophila* gut.**<br><sub>Zhang Y, …, **Li Y**, … Sehgal A. &nbsp;[Read ›](https://doi.org/10.7554/eLife.97130)</sub> | *eLife* |
+| 2025 | **A carnitine transporter at the blood–brain barrier modulates sleep via glial lipid metabolism in *Drosophila*.**<br><sub>Avila A, …, **Li Y**, … &nbsp;[Read ›](https://doi.org/10.1073/pnas.2421178122)</sub> | *PNAS* |
+| 2024 | **Modulation of RNA processing genes during sleep-dependent memory.**<br><sub>**Li Y**, … · First author &nbsp;[Read ›](https://doi.org/10.7554/eLife.89023)</sub> | *eLife* |
+| 2023 | **Ecdysone acts through cortex glia to regulate sleep in *Drosophila*.**<br><sub>**Li Y**, … · First author &nbsp;[Read ›](https://doi.org/10.7554/eLife.81723)</sub> | *eLife* |
 
 <details>
-<summary><b>Show 4 more co-authored papers (2020–2024)</b></summary>
+<summary>More publications</summary>
 
 <br>
 
 | Year | Publication | Journal |
 |:---:|:---|:---|
-| **2024** | **A neuron–glia lipid metabolic cycle couples daily sleep to mitochondrial homeostasis.**<br><sub>Haynes PR, …, **Li Y**, … &nbsp;[doi ↗](https://doi.org/10.1038/s41593-023-01568-1)</sub> | *Nat Neurosci* |
-| **2024** | **Evidence for a role of human blood-borne factors in mediating age-associated changes in molecular circadian rhythms.**<br><sub>Schwarz JE, …, **Li Y**, … Sehgal A. &nbsp;[doi ↗](https://doi.org/10.7554/eLife.88322)</sub> | *eLife* |
-| **2023** | **The microbiome stabilizes circadian rhythms in the gut.**<br><sub>Zhang Y, …, **Li Y**, … &nbsp;[doi ↗](https://doi.org/10.1073/pnas.2217532120)</sub> | *PNAS* |
-| **2020** | **AANAT1 functions in astrocytes to regulate sleep homeostasis.**<br><sub>Davla S, …, **Li Y**, … van Meyel DJ. &nbsp;[doi ↗](https://doi.org/10.7554/eLife.53994)</sub> | *eLife* |
+| 2024 | **A neuron–glia lipid metabolic cycle couples daily sleep to mitochondrial homeostasis.**<br><sub>Haynes PR, …, **Li Y**, … &nbsp;[Read ›](https://doi.org/10.1038/s41593-023-01568-1)</sub> | *Nat Neurosci* |
+| 2024 | **Evidence for a role of human blood-borne factors in mediating age-associated changes in molecular circadian rhythms.**<br><sub>Schwarz JE, …, **Li Y**, … Sehgal A. &nbsp;[Read ›](https://doi.org/10.7554/eLife.88322)</sub> | *eLife* |
+| 2023 | **The microbiome stabilizes circadian rhythms in the gut.**<br><sub>Zhang Y, …, **Li Y**, … &nbsp;[Read ›](https://doi.org/10.1073/pnas.2217532120)</sub> | *PNAS* |
+| 2020 | **AANAT1 functions in astrocytes to regulate sleep homeostasis.**<br><sub>Davla S, …, **Li Y**, … van Meyel DJ. &nbsp;[Read ›](https://doi.org/10.7554/eLife.53994)</sub> | *eLife* |
 
 </details>
 
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Li+Yongjun%5BAuthor%5D+AND+Philadelphia%5BAffiliation%5D&sort=date">See all on PubMed ›</a></p>
+
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" width="100%" alt="Thanks for stopping by. yongjunli2017@gmail.com. Opinions are my own.">
-</picture>
+---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yjli2017&style=flat-square&color=BC4C00&label=profile+views" alt="Profile views">
-</p>
+<p align="center"><sub>Yongjun Li · Bioinformatics Scientist · <a href="mailto:yongjunli2017@gmail.com">yongjunli2017@gmail.com</a><br>Opinions expressed here are solely my own.</sub></p>

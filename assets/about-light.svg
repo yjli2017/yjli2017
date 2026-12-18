@@ -1,28 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="About: Decoding full-length transcriptomes to illuminate rare genetic disease. Ph.D., University of Pennsylvania; M.S., The Wharton School.">
-<title>About: Decoding full-length transcriptomes to illuminate rare genetic disease. Ph.D., University of Pennsylvania; M.S., The Wharton School.</title>
-<defs><linearGradient id="hg" x1="0" x2="1"><stop offset="0" stop-color="#0969DA"/><stop offset="0.6" stop-color="#8250DF"/><stop offset="1" stop-color="#CF222E"/></linearGradient></defs>
-<rect x="0.5" y="0.5" width="623" height="259" rx="18" fill="#F6F8FA" stroke="#D0D7DE"/>
-<text x="36" y="46" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#0969DA" letter-spacing="1.6">MISSION</text>
-<text x="35" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1F2328" letter-spacing="-0.6">Decoding full-length transcriptomes</text>
-<text x="35" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="url(#hg)" letter-spacing="-0.6">to illuminate rare genetic disease.</text>
-<text x="36" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#59636E">I combine <tspan font-weight="600" fill="#1F2328">long-read sequencing</tspan>, <tspan font-weight="600" fill="#1F2328">short-read RNA-seq</tspan> and</text>
-<text x="36" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#59636E"><tspan font-weight="600" fill="#1F2328">single-cell</tspan> transcriptomics to build isoform-resolved maps</text>
-<text x="36" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#59636E">and uncover the splicing mechanisms behind neurodevelopmental</text>
-<text x="36" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#59636E">and rare genetic disorders.</text>
-<rect x="640.5" y="0.5" width="359" height="123" rx="18" fill="#F6F8FA" stroke="#D0D7DE"/>
-<text x="664" y="36" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0969DA" letter-spacing="1.4">DOCTORATE</text>
-<text x="663" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1F2328" letter-spacing="-0.8">Penn</text>
-<text x="664" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#59636E">Ph.D. · University of Pennsylvania</text>
-<rect x="940" y="30" width="40" height="40" rx="11" fill="#0969DA" fill-opacity="0.12"/>
-<polyline points="948.0,50.0 949.0,52.1 950.0,54.0 951.0,55.7 952.0,56.9 953.0,57.7 954.0,58.0 955.0,57.7 956.0,56.9 957.0,55.7 958.0,54.0 959.0,52.1 960.0,50.0 961.0,47.9 962.0,46.0 963.0,44.3 964.0,43.1 965.0,42.3 966.0,42.0 967.0,42.3 968.0,43.1 969.0,44.3 970.0,46.0 971.0,47.9 972.0,50.0" fill="none" stroke="#0969DA" stroke-width="2" stroke-linecap="round"/>
-<polyline points="948.0,50.0 949.0,47.9 950.0,46.0 951.0,44.3 952.0,43.1 953.0,42.3 954.0,42.0 955.0,42.3 956.0,43.1 957.0,44.3 958.0,46.0 959.0,47.9 960.0,50.0 961.0,52.1 962.0,54.0 963.0,55.7 964.0,56.9 965.0,57.7 966.0,58.0 967.0,57.7 968.0,56.9 969.0,55.7 970.0,54.0 971.0,52.1 972.0,50.0" fill="none" stroke="#0969DA" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round"/>
-<rect x="640.5" y="136.5" width="359" height="123" rx="18" fill="#F6F8FA" stroke="#D0D7DE"/>
-<text x="664" y="172" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#8250DF" letter-spacing="1.4">QUANTITATIVE</text>
-<text x="663" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1F2328" letter-spacing="-0.8">Wharton</text>
-<text x="664" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#59636E">M.S. · The Wharton School</text>
-<rect x="940" y="166" width="40" height="40" rx="11" fill="#8250DF" fill-opacity="0.12"/>
-<rect x="948" y="188" width="4.5" height="10" rx="1.5" fill="#8250DF" fill-opacity="0.45"/>
-<rect x="955" y="180" width="4.5" height="18" rx="1.5" fill="#8250DF" fill-opacity="0.63"/>
-<rect x="962" y="184" width="4.5" height="14" rx="1.5" fill="#8250DF" fill-opacity="0.81"/>
-<rect x="969" y="174" width="4.5" height="24" rx="1.5" fill="#8250DF" fill-opacity="0.99"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 272" width="1000" height="272" role="img" aria-label="Long reads. Full isoforms. Clearer answers for rare disease. Ph.D., University of Pennsylvania; M.S., The Wharton School.">
+<title>Long reads. Full isoforms. Clearer answers for rare disease. Ph.D., University of Pennsylvania; M.S., The Wharton School.</title>
+<defs><linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#0071E3"/><stop offset="0.5" stop-color="#0071E3"/><stop offset="1" stop-color="#8944AB"/></linearGradient><linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#8944AB"/><stop offset="0.5" stop-color="#E3007A"/><stop offset="1" stop-color="#E3007A"/></linearGradient></defs>
+<rect x="0" y="0" width="624" height="272" rx="22" fill="#F5F5F7"/>
+<text x="40" y="72" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1D1D1F" letter-spacing="-0.8">Long reads. Full isoforms.</text>
+<text x="40" y="108" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#86868B" letter-spacing="-0.8">Clearer answers for rare disease.</text>
+<text x="40" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#6E6E73" letter-spacing="-0.1">I combine long-read sequencing, short-read RNA-seq and</text>
+<text x="40" y="181" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#6E6E73" letter-spacing="-0.1">single-cell transcriptomics to build isoform-resolved maps</text>
+<text x="40" y="206" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#6E6E73" letter-spacing="-0.1">and uncover the splicing mechanisms behind</text>
+<text x="40" y="231" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#6E6E73" letter-spacing="-0.1">neurodevelopmental and rare genetic disorders.</text>
+<rect x="640" y="0" width="360" height="132" rx="22" fill="#F5F5F7"/>
+<text x="670" y="38" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#6E6E73">Doctorate</text>
+<text x="668" y="86" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="url(#pg)" letter-spacing="-1.4">Penn</text>
+<text x="670" y="112" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6E6E73">University of Pennsylvania</text>
+<rect x="640" y="140" width="360" height="132" rx="22" fill="#F5F5F7"/>
+<text x="670" y="178" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#6E6E73">Master of Science</text>
+<text x="668" y="226" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="url(#wg)" letter-spacing="-1.4">Wharton</text>
+<text x="670" y="252" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6E6E73">The Wharton School</text>
 </svg>
