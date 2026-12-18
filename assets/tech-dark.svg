@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 318" width="1000" height="318" role="img" aria-label="Toolkit: Python, R, Bash, Linux, Statistics, Git; long-read and single-cell RNA-seq, splicing analysis, machine learning; Snakemake, HPC/SLURM, Jupyter, RStudio.">
+<title>Toolkit: Python, R, Bash, Linux, Statistics, Git; long-read and single-cell RNA-seq, splicing analysis, machine learning; Snakemake, HPC/SLURM, Jupyter, RStudio.</title>
+<rect x="0.5" y="0.5" width="321" height="317" rx="16" fill="#161B22" stroke="#30363D"/>
+<text x="22" y="36" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#58A6FF" letter-spacing="1.4">LANGUAGES</text>
+<text x="22" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#E6EDF3" letter-spacing="-0.3">Core toolkit</text>
+<rect x="22.0" y="84" width="134.0" height="64" rx="12" fill="#0D1117" stroke="#30363D"/>
+<circle cx="39.0" cy="107" r="4" fill="#58A6FF"/>
+<text x="51.0" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#E6EDF3">Python</text>
+<text x="51.0" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198A1">Core · ML</text>
+<rect x="166.0" y="84" width="134.0" height="64" rx="12" fill="#0D1117" stroke="#30363D"/>
+<circle cx="183.0" cy="107" r="4" fill="#39C5CF"/>
+<text x="195.0" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#E6EDF3">R</text>
+<text x="195.0" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198A1">Bioconductor</text>
+<rect x="22.0" y="160" width="134.0" height="64" rx="12" fill="#0D1117" stroke="#30363D"/>
+<circle cx="39.0" cy="183" r="4" fill="#3FB950"/>
+<text x="51.0" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#E6EDF3">Bash</text>
+<text x="51.0" y="209" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198A1">Automation</text>
+<rect x="166.0" y="160" width="134.0" height="64" rx="12" fill="#0D1117" stroke="#30363D"/>
+<circle cx="183.0" cy="183" r="4" fill="#F0883E"/>
+<text x="195.0" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#E6EDF3">Linux</text>
+<text x="195.0" y="209" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198A1">Cluster CLI</text>
+<rect x="22.0" y="236" width="134.0" height="64" rx="12" fill="#0D1117" stroke="#30363D"/>
+<circle cx="39.0" cy="259" r="4" fill="#BC8CFF"/>
+<text x="51.0" y="264" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#E6EDF3">Statistics</text>
+<text x="51.0" y="285" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198A1">Inference</text>
+<rect x="166.0" y="236" width="134.0" height="64" rx="12" fill="#0D1117" stroke="#30363D"/>
+<circle cx="183.0" cy="259" r="4" fill="#FF7B72"/>
+<text x="195.0" y="264" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#E6EDF3">Git</text>
+<text x="195.0" y="285" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#9198A1">Versioning</text>
+<g transform="translate(339,0)">
+<rect x="0.5" y="0.5" width="321" height="317" rx="16" fill="#161B22" stroke="#30363D"/>
+<text x="22" y="36" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#3FB950" letter-spacing="1.4">GENOMICS</text>
+<text x="22" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#E6EDF3" letter-spacing="-0.3">Methods &amp; modeling</text>
+<rect x="22" y="84" width="278" height="44" rx="12" fill="#0D1117" stroke="#30363D"/>
+<circle cx="39" cy="106" r="4" fill="#3FB950"/>
+<text x="51" y="111.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#E6EDF3">Long-read RNA-seq</text>
+<text x="286" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9198A1" text-anchor="end">ONT</text>
+<rect x="22" y="138" width="278" height="44" rx="12" fill="#0D1117" stroke="#30363D"/>
+<circle cx="39" cy="160" r="4" fill="#39C5CF"/>
+<text x="51" y="165.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#E6EDF3">Single-cell RNA-seq</text>
+<text x="286" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9198A1" text-anchor="end">scRNA-seq</text>
+<rect x="22" y="192" width="278" height="44" rx="12" fill="#0D1117" stroke="#30363D"/>
+<circle cx="39" cy="214" r="4" fill="#FF7B72"/>
+<text x="51" y="219.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#E6EDF3">Splicing analysis</text>
+<text x="286" y="219" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9198A1" text-anchor="end">Junctions · PSI</text>
+<rect x="22" y="246" width="278" height="44" rx="12" fill="#0D1117" stroke="#30363D"/>
+<circle cx="39" cy="268" r="4" fill="#BC8CFF"/>
+<text x="51" y="273.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#E6EDF3">Machine learning</text>
+<text x="286" y="273" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9198A1" text-anchor="end">scikit-learn</text>
+</g>
+<g transform="translate(678,0)">
+<rect x="0.5" y="0.5" width="321" height="317" rx="16" fill="#161B22" stroke="#30363D"/>
+<text x="22" y="36" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#F0883E" letter-spacing="1.4">INFRASTRUCTURE</text>
+<text x="22" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#E6EDF3" letter-spacing="-0.3">Workflows &amp; compute</text>
+<rect x="22" y="84" width="278" height="44" rx="12" fill="#0D1117" stroke="#30363D"/>
+<circle cx="39" cy="106" r="4" fill="#F0883E"/>
+<text x="51" y="111.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#E6EDF3">Snakemake</text>
+<text x="286" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9198A1" text-anchor="end">Pipelines</text>
+<rect x="22" y="138" width="278" height="44" rx="12" fill="#0D1117" stroke="#30363D"/>
+<circle cx="39" cy="160" r="4" fill="#58A6FF"/>
+<text x="51" y="165.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#E6EDF3">HPC · SLURM</text>
+<text x="286" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9198A1" text-anchor="end">Cluster compute</text>
+<rect x="22" y="192" width="278" height="44" rx="12" fill="#0D1117" stroke="#30363D"/>
+<circle cx="39" cy="214" r="4" fill="#F0883E"/>
+<text x="51" y="219.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#E6EDF3">Jupyter</text>
+<text x="286" y="219" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9198A1" text-anchor="end">Notebooks</text>
+<rect x="22" y="246" width="278" height="44" rx="12" fill="#0D1117" stroke="#30363D"/>
+<circle cx="39" cy="268" r="4" fill="#39C5CF"/>
+<text x="51" y="273.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="650" fill="#E6EDF3">RStudio</text>
+<text x="286" y="273" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9198A1" text-anchor="end">Statistical modeling</text>
+</g>
+</svg>
